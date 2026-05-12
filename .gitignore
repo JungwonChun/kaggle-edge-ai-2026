@@ -1,0 +1,57 @@
+# Model checkpoints / binaries (~3GB total)
+*.onnx
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.h5
+
+# Dataset / large data
+data/
+*.zip
+2026-1-machine-learning-in-prace.zip
+
+# Output directories (contain checkpoints + intermediate artifacts)
+mega_kd/
+kd_models/
+grid_models/
+ta_experiments/
+strong_students/
+soup/
+hp_grid/
+speed_grid/
+quantized/
+cv_eval/
+_wheels/
+_wheels_ov/
+_kaggle_weights/
+_kaggle_kernel/
+
+# Allow JSON results from output dirs (re-include selectively)
+!**/*.json
+
+# Notebooks generated programmatically (large outputs)
+submit_fastvit_t12.ipynb
+
+# Per-run logs
+*.log
+**/_runner.log
+**/_run.log
+**/_v2_runner.log
+**/_v3_runner.log
+**/_v4_runner.log
+**/_hard_stress.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
