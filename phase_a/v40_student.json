@@ -1,0 +1,8 @@
+{
+  "val_f1": 100.0,
+  "used_ema": false,
+  "train_sec": 182.36501479148865,
+  "local_180_sec": 0.25304635200063785,
+  "kaggle_est_sec": 1.6827582408042419,
+  "teacher": "convnext_base.fb_in22k_ft_in1k"
+}

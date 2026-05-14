@@ -1,0 +1,13 @@
+{
+  "id": "jungwonchun/neu-det-multi-onnx-inference-benchmark",
+  "title": "neu-det-multi-onnx-inference-benchmark",
+  "code_file": "bench_all_models.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": ["jungwonchun/neudet-bench-onnx"],
+  "competition_sources": ["2026-1-machine-learning-in-prace"],
+  "kernel_sources": []
+}

@@ -1,0 +1,37 @@
+{
+  "mnv3_large_128": {
+    "input_size": 128,
+    "params_M": 4.21,
+    "val_f1": 100.0,
+    "hidden_f1": null,
+    "note": "NEW: MobileNetV3-Large"
+  },
+  "effnet_b0_128": {
+    "input_size": 128,
+    "params_M": 4.02,
+    "val_f1": 100.0,
+    "hidden_f1": null,
+    "note": "NEW: EfficientNet-B0"
+  },
+  "convnextv2_atto_128": {
+    "input_size": 128,
+    "params_M": 3.39,
+    "val_f1": 100.0,
+    "hidden_f1": null,
+    "note": "NEW: ConvNeXtV2-Atto"
+  },
+  "edgenext_s_128": {
+    "input_size": 128,
+    "params_M": 5.28,
+    "val_f1": 100.0,
+    "hidden_f1": null,
+    "note": "NEW: EdgeNeXt-Small"
+  },
+  "t8d_neudet_paper": {
+    "input_size": 128,
+    "params_M": 6.5,
+    "val_f1": null,
+    "hidden_f1": 0.9554,
+    "note": "v26 baseline (T8d_128)"
+  }
+}

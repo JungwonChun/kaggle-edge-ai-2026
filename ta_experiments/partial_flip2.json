@@ -1,0 +1,18 @@
+{
+  "name": "partial_flip2",
+  "strategy": "partial",
+  "aug": "partial_flip2",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 61.865291541002044,
+    "blur19": 55.62119829007906,
+    "blur23": 50.95798055770911,
+    "noise": 94.50696019129269,
+    "jpeg30": 99.44429008057794,
+    "stress_avg": 72.47914413213218
+  },
+  "train_time_sec": 67.42058968544006,
+  "trainable_M": 6.283846
+}

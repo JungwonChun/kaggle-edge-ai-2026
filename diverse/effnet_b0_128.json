@@ -1,0 +1,12 @@
+{
+  "name": "effnet_b0_128",
+  "model_id": "efficientnet_b0.ra_in1k",
+  "input_size": 128,
+  "best_lr": 0.001,
+  "val_f1": 100.0,
+  "params_M": 4.015234,
+  "local_180_sec": 0.202818268999863,
+  "kaggle_est_sec": 1.348741488849089,
+  "onnx_size_mb": 16.035605,
+  "onnx_path": "/home/jungwonchun/ml/diverse/effnet_b0_128.onnx"
+}

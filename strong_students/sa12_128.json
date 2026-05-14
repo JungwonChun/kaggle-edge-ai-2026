@@ -1,0 +1,12 @@
+{
+  "name": "sa12_128",
+  "model_id": "fastvit_sa12.apple_dist_in1k",
+  "input_size": 128,
+  "params_M": 10.562118,
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "train_time_sec": 115.57867550849915,
+  "local_180_sec": 0.3382294920002096,
+  "kaggle_sec_est": 2.2492261218013936,
+  "onnx_path": "/home/jungwonchun/ml/strong_students/sa12_128.onnx"
+}

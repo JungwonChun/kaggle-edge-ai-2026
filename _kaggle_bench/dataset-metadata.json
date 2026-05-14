@@ -1,0 +1,9 @@
+{
+  "title": "NEU-DET ONNX Benchmark Bundle",
+  "id": "jungwonchun/neudet-bench-onnx",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ]
+}

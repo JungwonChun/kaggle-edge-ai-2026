@@ -1,0 +1,18 @@
+[
+  {
+    "label": "soup_t12_128",
+    "model_id": "fastvit_t12.apple_in1k",
+    "input_size": 128,
+    "seed_f1s": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "soup_val_f1": 34.47274858252755,
+    "local_180_sec": 0.255334433999451,
+    "kaggle_est_sec": 1.6979739860963492,
+    "onnx_path": "/home/jungwonchun/ml/soup/soup_t12_128.onnx"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "val_before_recal": 34.77925583188741,
+  "val_after_recal": 96.13387554065521,
+  "val_after_reparam": 96.13387554065521,
+  "seed_info": [
+    {
+      "seed": 0,
+      "raw_final_f1": 100.0,
+      "train_sec": 77.84231328964233
+    },
+    {
+      "seed": 1,
+      "raw_final_f1": 100.0,
+      "train_sec": 65.19154810905457
+    },
+    {
+      "seed": 2,
+      "raw_final_f1": 98.8876529477197,
+      "train_sec": 65.24827456474304
+    },
+    {
+      "seed": 42,
+      "raw_final_f1": 98.8876529477197,
+      "train_sec": 65.34134984016418
+    },
+    {
+      "seed": 100,
+      "raw_final_f1": 100.0,
+      "train_sec": 65.4553050994873
+    }
+  ],
+  "local_180_sec": 0.25568412899974646,
+  "kaggle_est_sec": 1.7002994578483142
+}

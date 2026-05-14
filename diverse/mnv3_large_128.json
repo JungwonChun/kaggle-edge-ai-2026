@@ -1,0 +1,12 @@
+{
+  "name": "mnv3_large_128",
+  "model_id": "mobilenetv3_large_100.ra_in1k",
+  "input_size": 128,
+  "best_lr": 0.001,
+  "val_f1": 100.0,
+  "params_M": 4.209718,
+  "local_180_sec": 0.0632666500000596,
+  "kaggle_est_sec": 0.42072322250039634,
+  "onnx_size_mb": 16.826028,
+  "onnx_path": "/home/jungwonchun/ml/diverse/mnv3_large_128.onnx"
+}

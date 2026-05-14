@@ -1,0 +1,12 @@
+{
+  "name": "mobilevitv2_128",
+  "model_id": "mobilevitv2_100.cvnets_in1k",
+  "input_size": 128,
+  "best_lr": 0.0003,
+  "val_f1": 100.0,
+  "params_M": 4.391919,
+  "local_180_sec": 0.4915254659999846,
+  "kaggle_est_sec": 3.2686443488998975,
+  "onnx_size_mb": 17.675227,
+  "onnx_path": "/home/jungwonchun/ml/diverse/mobilevitv2_128.onnx"
+}

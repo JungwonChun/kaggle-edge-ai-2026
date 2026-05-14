@@ -1,0 +1,12 @@
+{
+  "name": "effnetv2_s_128",
+  "model_id": "tf_efficientnetv2_s.in21k_ft_in1k",
+  "input_size": 128,
+  "best_lr": 0.001,
+  "val_f1": 100.0,
+  "params_M": 20.185174,
+  "local_180_sec": 0.48827979900011087,
+  "kaggle_est_sec": 3.2470606633507373,
+  "onnx_size_mb": 80.628193,
+  "onnx_path": "/home/jungwonchun/ml/diverse/effnetv2_s_128.onnx"
+}

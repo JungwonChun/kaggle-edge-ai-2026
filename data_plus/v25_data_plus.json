@@ -1,0 +1,13 @@
+{
+  "val_f1": 100.0,
+  "used_ema": false,
+  "train_sec": 111.96912217140198,
+  "local_180_sec": 0.25245653000001766,
+  "kaggle_est_sec": 1.6788359245001176,
+  "features": [
+    "aug_neudet",
+    "RandomResizedCrop",
+    "CLAHE",
+    "MixUp_0.05"
+  ]
+}

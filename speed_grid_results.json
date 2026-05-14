@@ -1,0 +1,194 @@
+[
+  {
+    "group": "main",
+    "batch": 32,
+    "threads": 1,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 1.382471256001736,
+    "inference_only_sec": 1.2640120690011827
+  },
+  {
+    "group": "main",
+    "batch": 32,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.8194157759971858,
+    "inference_only_sec": 0.709034765000979
+  },
+  {
+    "group": "main",
+    "batch": 32,
+    "threads": 4,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.5704335730006278,
+    "inference_only_sec": 0.4529438839999784
+  },
+  {
+    "group": "main",
+    "batch": 32,
+    "threads": 8,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.4422781159992155,
+    "inference_only_sec": 0.32175517399809905
+  },
+  {
+    "group": "main",
+    "batch": 64,
+    "threads": 1,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 1.389587643003324,
+    "inference_only_sec": 1.2835194769977534
+  },
+  {
+    "group": "main",
+    "batch": 64,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.8311763739984599,
+    "inference_only_sec": 0.72333825700116
+  },
+  {
+    "group": "main",
+    "batch": 64,
+    "threads": 4,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.5977817969978787,
+    "inference_only_sec": 0.4974502860022767
+  },
+  {
+    "group": "main",
+    "batch": 64,
+    "threads": 8,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.49965918700036127,
+    "inference_only_sec": 0.38209643500158563
+  },
+  {
+    "group": "main",
+    "batch": 90,
+    "threads": 1,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 1.4157395120018919,
+    "inference_only_sec": 1.2896782390016597
+  },
+  {
+    "group": "main",
+    "batch": 90,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.8564488909978536,
+    "inference_only_sec": 0.7287206620021607
+  },
+  {
+    "group": "main",
+    "batch": 90,
+    "threads": 4,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.6263712139989366,
+    "inference_only_sec": 0.5015793640013726
+  },
+  {
+    "group": "main",
+    "batch": 90,
+    "threads": 8,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.5198540730016248,
+    "inference_only_sec": 0.3930205059987202
+  },
+  {
+    "group": "main",
+    "batch": 180,
+    "threads": 1,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 1.426261335000163,
+    "inference_only_sec": 1.2950778209997225
+  },
+  {
+    "group": "main",
+    "batch": 180,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.8744347220017517,
+    "inference_only_sec": 0.7381671910006844
+  },
+  {
+    "group": "main",
+    "batch": 180,
+    "threads": 4,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.6392398880016117,
+    "inference_only_sec": 0.5133355229991139
+  },
+  {
+    "group": "main",
+    "batch": 180,
+    "threads": 8,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.5461776760021166,
+    "inference_only_sec": 0.412852945002669
+  },
+  {
+    "group": "opt_level",
+    "batch": 180,
+    "threads": 2,
+    "opt": "DISABLE_ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 2.0777169659995707
+  },
+  {
+    "group": "opt_level",
+    "batch": 180,
+    "threads": 2,
+    "opt": "BASIC",
+    "preproc": "PIL",
+    "pipeline_sec": 2.0563870769983623
+  },
+  {
+    "group": "opt_level",
+    "batch": 180,
+    "threads": 2,
+    "opt": "EXTENDED",
+    "preproc": "PIL",
+    "pipeline_sec": 1.5146250980033074
+  },
+  {
+    "group": "opt_level",
+    "batch": 180,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.8698527160013327
+  },
+  {
+    "group": "preproc",
+    "batch": 180,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "PIL",
+    "pipeline_sec": 0.8704985010008386
+  },
+  {
+    "group": "preproc",
+    "batch": 180,
+    "threads": 2,
+    "opt": "ALL",
+    "preproc": "cv2",
+    "pipeline_sec": 0.835064726001292
+  }
+]

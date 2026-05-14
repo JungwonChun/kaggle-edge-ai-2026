@@ -1,0 +1,12 @@
+{
+  "name": "edgenext_s_128",
+  "model_id": "edgenext_small.usi_in1k",
+  "input_size": 128,
+  "best_lr": 0.0001,
+  "val_f1": 100.0,
+  "params_M": 5.283662,
+  "local_180_sec": 0.2673701260000598,
+  "kaggle_est_sec": 1.778011337900398,
+  "onnx_size_mb": 21.299241,
+  "onnx_path": "/home/jungwonchun/ml/diverse/edgenext_s_128.onnx"
+}

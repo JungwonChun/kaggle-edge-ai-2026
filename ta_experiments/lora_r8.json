@@ -1,0 +1,18 @@
+{
+  "name": "lora_r8",
+  "strategy": "lora",
+  "aug": "lora_r8",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 99.25910489539275,
+    "blur19": 98.70272537905772,
+    "blur23": 97.02437193282249,
+    "noise": 100.0,
+    "jpeg30": 99.44429008057794,
+    "stress_avg": 98.88609845757018
+  },
+  "train_time_sec": 76.9006233215332,
+  "trainable_M": 6.534854
+}

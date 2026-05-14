@@ -1,0 +1,18 @@
+{
+  "name": "aug_zero",
+  "strategy": "full",
+  "aug": "aug_zero",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 69.8784383731999,
+    "blur19": 63.24092736610648,
+    "blur23": 60.603812369943654,
+    "noise": 100.0,
+    "jpeg30": 100.0,
+    "stress_avg": 78.74463562185001
+  },
+  "train_time_sec": 88.11378860473633,
+  "trainable_M": 6.534854
+}

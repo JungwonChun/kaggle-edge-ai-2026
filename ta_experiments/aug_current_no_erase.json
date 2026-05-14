@@ -1,0 +1,18 @@
+{
+  "name": "aug_current_no_erase",
+  "strategy": "full",
+  "aug": "aug_current_no_erase",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 99.25910489539275,
+    "blur19": 98.51715815964515,
+    "blur23": 96.83487713308818,
+    "noise": 100.0,
+    "jpeg30": 99.44429008057794,
+    "stress_avg": 98.81108605374081
+  },
+  "train_time_sec": 77.06066250801086,
+  "trainable_M": 6.534854
+}

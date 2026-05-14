@@ -1,0 +1,12 @@
+{
+  "name": "mnv4_med_128",
+  "model_id": "mobilenetv4_conv_medium.e500_r256_in1k",
+  "input_size": 128,
+  "params_M": 8.442198,
+  "val_macro_f1": 99.44429008057794,
+  "used_ema": false,
+  "train_time_sec": 105.31163668632507,
+  "local_180_sec": 0.09398919599971123,
+  "kaggle_sec_est": 0.6250281533980797,
+  "onnx_path": "/home/jungwonchun/ml/strong_students/mnv4_med_128.onnx"
+}

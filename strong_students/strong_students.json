@@ -1,0 +1,38 @@
+[
+  {
+    "name": "sa12_128",
+    "model_id": "fastvit_sa12.apple_dist_in1k",
+    "input_size": 128,
+    "params_M": 10.562118,
+    "val_macro_f1": 100.0,
+    "used_ema": false,
+    "train_time_sec": 115.57867550849915,
+    "local_180_sec": 0.3382294920002096,
+    "kaggle_sec_est": 2.2492261218013936,
+    "onnx_path": "/home/jungwonchun/ml/strong_students/sa12_128.onnx"
+  },
+  {
+    "name": "sa12_96",
+    "model_id": "fastvit_sa12.apple_dist_in1k",
+    "input_size": 96,
+    "params_M": 10.562118,
+    "val_macro_f1": 100.0,
+    "used_ema": false,
+    "train_time_sec": 102.33457326889038,
+    "local_180_sec": 0.17149575900020864,
+    "kaggle_sec_est": 1.1404467973513874,
+    "onnx_path": "/home/jungwonchun/ml/strong_students/sa12_96.onnx"
+  },
+  {
+    "name": "mnv4_med_128",
+    "model_id": "mobilenetv4_conv_medium.e500_r256_in1k",
+    "input_size": 128,
+    "params_M": 8.442198,
+    "val_macro_f1": 99.44429008057794,
+    "used_ema": false,
+    "train_time_sec": 105.31163668632507,
+    "local_180_sec": 0.09398919599971123,
+    "kaggle_sec_est": 0.6250281533980797,
+    "onnx_path": "/home/jungwonchun/ml/strong_students/mnv4_med_128.onnx"
+  }
+]

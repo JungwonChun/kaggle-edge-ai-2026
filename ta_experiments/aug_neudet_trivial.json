@@ -1,0 +1,18 @@
+{
+  "name": "aug_neudet_trivial",
+  "strategy": "full",
+  "aug": "aug_neudet_trivial",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 99.25585793130419,
+    "blur19": 98.13866366185546,
+    "blur23": 96.45884983783087,
+    "noise": 99.25905344077059,
+    "jpeg30": 98.8876529477197,
+    "stress_avg": 98.40001556389616
+  },
+  "train_time_sec": 78.02590274810791,
+  "trainable_M": 6.534854
+}

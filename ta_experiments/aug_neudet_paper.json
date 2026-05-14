@@ -1,0 +1,18 @@
+{
+  "name": "aug_neudet_paper",
+  "strategy": "full",
+  "aug": "aug_neudet_paper",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 99.0736674165763,
+    "blur19": 98.52287425877307,
+    "blur23": 97.23770363118717,
+    "noise": 99.2587443696252,
+    "jpeg30": 100.0,
+    "stress_avg": 98.81859793523236
+  },
+  "train_time_sec": 78.65075898170471,
+  "trainable_M": 6.534854
+}

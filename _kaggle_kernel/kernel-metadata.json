@@ -1,0 +1,13 @@
+{
+  "id": "jungwonchun/fastvit-t12-edge-ai-submit",
+  "title": "FastViT-T12 Edge AI Submit",
+  "code_file": "submit_fastvit_t12.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": ["jungwonchun/fastvit-t12-neu-det"],
+  "competition_sources": ["2026-1-machine-learning-in-prace"],
+  "kernel_sources": []
+}

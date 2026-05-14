@@ -1,0 +1,18 @@
+{
+  "name": "linear_probe",
+  "strategy": "linear",
+  "aug": "linear_probe",
+  "val_macro_f1": 99.44429008057794,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 99.44429008057794,
+    "blur11": 98.33177213545086,
+    "blur19": 96.84974736419622,
+    "blur23": 95.36475644692432,
+    "noise": 61.05195312105102,
+    "jpeg30": 98.8876529477197,
+    "stress_avg": 90.09717640306843
+  },
+  "train_time_sec": 67.4090633392334,
+  "trainable_M": 5.90087
+}

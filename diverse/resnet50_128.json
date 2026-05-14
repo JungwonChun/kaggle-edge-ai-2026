@@ -1,0 +1,12 @@
+{
+  "name": "resnet50_128",
+  "model_id": "resnet50.a1_in1k",
+  "input_size": 128,
+  "best_lr": 0.0001,
+  "val_f1": 100.0,
+  "params_M": 23.520326,
+  "local_180_sec": 0.41684032700004536,
+  "kaggle_est_sec": 2.7719881745503017,
+  "onnx_size_mb": 93.999412,
+  "onnx_path": "/home/jungwonchun/ml/diverse/resnet50_128.onnx"
+}

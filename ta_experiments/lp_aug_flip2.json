@@ -1,0 +1,18 @@
+{
+  "name": "lp_aug_flip2",
+  "strategy": "linear",
+  "aug": "lp_aug_flip2",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 47.89829923500807,
+    "blur19": 39.44384952749275,
+    "blur23": 37.5934013695878,
+    "noise": 58.90019269196393,
+    "jpeg30": 98.88888888888889,
+    "stress_avg": 56.54492634258829
+  },
+  "train_time_sec": 65.87841773033142,
+  "trainable_M": 5.90087
+}

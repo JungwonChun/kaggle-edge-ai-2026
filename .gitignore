@@ -1,46 +1,35 @@
-# Model checkpoints / binaries (~3GB total)
+# Binary model artifacts (large)
 *.onnx
 *.pth
 *.pt
 *.bin
 *.safetensors
 *.h5
+*.tflite
+*.whl
 
-# Dataset / large data
-data/
+# Archives
 *.zip
+*.tar.gz
+*.tar
+*.tgz
+
+# Data (already downloaded, gitignore)
+data/
 2026-1-machine-learning-in-prace.zip
 
-# Output directories (contain checkpoints + intermediate artifacts)
-mega_kd/
-kd_models/
-grid_models/
-ta_experiments/
-strong_students/
-soup/
-hp_grid/
-speed_grid/
-quantized/
-cv_eval/
-_wheels/
-_wheels_ov/
-_kaggle_weights/
-_kaggle_kernel/
-
-# Allow JSON results from output dirs (re-include selectively)
-!**/*.json
-
-# Notebooks generated programmatically (large outputs)
-submit_fastvit_t12.ipynb
-
-# Per-run logs
+# Per-run logs / temp output
 *.log
 **/_runner.log
 **/_run.log
 **/_v2_runner.log
 **/_v3_runner.log
 **/_v4_runner.log
-**/_hard_stress.log
+**/_grid_runner.log
+
+# Submission samples
+submission.csv
+submission_fastvit_t12.csv
 
 # Python
 __pycache__/
@@ -55,3 +44,16 @@ __pycache__/
 .idea/
 .DS_Store
 *.swp
+
+# Big intermediate / per-run dirs (over 100MB or duplicated)
+teacher_v2/
+_diag2/
+_kaggle_diag/
+_kaggle_ov_diag/
+_wheels/
+_wheels_ov/
+
+# Allow notebooks, JSON, MD
+!*.ipynb
+!*.json
+!*.md

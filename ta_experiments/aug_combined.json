@@ -1,0 +1,18 @@
+{
+  "name": "aug_combined",
+  "strategy": "full",
+  "aug": "aug_combined",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 99.44429008057794,
+    "blur11": 99.07062129149683,
+    "blur19": 97.76806560629946,
+    "blur23": 95.71036138177708,
+    "noise": 100.0,
+    "jpeg30": 98.8876529477197,
+    "stress_avg": 98.28734024545861
+  },
+  "train_time_sec": 79.48223090171814,
+  "trainable_M": 6.534854
+}

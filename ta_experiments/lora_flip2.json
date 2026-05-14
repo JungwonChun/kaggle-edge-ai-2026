@@ -1,0 +1,18 @@
+{
+  "name": "lora_flip2",
+  "strategy": "lora",
+  "aug": "lora_flip2",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 64.91582265232303,
+    "blur19": 54.841287083416994,
+    "blur23": 50.06644798998625,
+    "noise": 100.0,
+    "jpeg30": 100.0,
+    "stress_avg": 73.96471154514525
+  },
+  "train_time_sec": 75.65780329704285,
+  "trainable_M": 6.534854
+}

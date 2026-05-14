@@ -1,0 +1,302 @@
+[
+  {
+    "name": "convnextv2_atto_128",
+    "model_id": "convnextv2_atto.fcmae_ft_in1k",
+    "input_size": 128,
+    "lr": 3e-05,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 3.389326,
+    "train_sec": 65.16662931442261
+  },
+  {
+    "name": "convnextv2_atto_128",
+    "model_id": "convnextv2_atto.fcmae_ft_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 3.389326,
+    "train_sec": 51.07540321350098
+  },
+  {
+    "name": "convnextv2_atto_128",
+    "model_id": "convnextv2_atto.fcmae_ft_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 3.389326,
+    "train_sec": 50.92096519470215
+  },
+  {
+    "name": "convnextv2_femto_128",
+    "model_id": "convnextv2_femto.fcmae_ft_in1k",
+    "input_size": 128,
+    "lr": 3e-05,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.85055,
+    "train_sec": 64.46264457702637
+  },
+  {
+    "name": "convnextv2_femto_128",
+    "model_id": "convnextv2_femto.fcmae_ft_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.85055,
+    "train_sec": 53.92868232727051
+  },
+  {
+    "name": "convnextv2_femto_128",
+    "model_id": "convnextv2_femto.fcmae_ft_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.85055,
+    "train_sec": 53.906710624694824
+  },
+  {
+    "name": "convnextv2_nano_128",
+    "model_id": "convnextv2_nano.fcmae_ft_in22k_in1k",
+    "input_size": 128,
+    "lr": 3e-05,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 14.986646,
+    "train_sec": 78.20428681373596
+  },
+  {
+    "name": "convnextv2_nano_128",
+    "model_id": "convnextv2_nano.fcmae_ft_in22k_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 14.986646,
+    "train_sec": 67.18980097770691
+  },
+  {
+    "name": "convnextv2_nano_128",
+    "model_id": "convnextv2_nano.fcmae_ft_in22k_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 14.986646,
+    "train_sec": 67.48773407936096
+  },
+  {
+    "name": "effnet_b0_128",
+    "model_id": "efficientnet_b0.ra_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 94.31691930170322,
+    "used_ema": false,
+    "params_M": 4.015234,
+    "train_sec": 75.19912958145142
+  },
+  {
+    "name": "effnet_b0_128",
+    "model_id": "efficientnet_b0.ra_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 98.32915622389308,
+    "used_ema": false,
+    "params_M": 4.015234,
+    "train_sec": 55.3495888710022
+  },
+  {
+    "name": "effnet_b0_128",
+    "model_id": "efficientnet_b0.ra_in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.015234,
+    "train_sec": 55.14639735221863
+  },
+  {
+    "name": "effnetv2_s_128",
+    "model_id": "tf_efficientnetv2_s.in21k_ft_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 97.24393629456459,
+    "used_ema": false,
+    "params_M": 20.185174,
+    "train_sec": 99.14188361167908
+  },
+  {
+    "name": "effnetv2_s_128",
+    "model_id": "tf_efficientnetv2_s.in21k_ft_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 99.44429008057794,
+    "used_ema": false,
+    "params_M": 20.185174,
+    "train_sec": 80.13831901550293
+  },
+  {
+    "name": "effnetv2_s_128",
+    "model_id": "tf_efficientnetv2_s.in21k_ft_in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 20.185174,
+    "train_sec": 79.47476649284363
+  },
+  {
+    "name": "tinyvit_5m_128",
+    "model_id": "tiny_vit_5m_224.in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 5.07369,
+    "train_sec": 76.76348876953125
+  },
+  {
+    "name": "tinyvit_5m_128",
+    "model_id": "tiny_vit_5m_224.in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 5.07369,
+    "train_sec": 66.95737028121948
+  },
+  {
+    "name": "tinyvit_5m_128",
+    "model_id": "tiny_vit_5m_224.in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 5.07369,
+    "train_sec": 66.47908139228821
+  },
+  {
+    "name": "mobilevitv2_128",
+    "model_id": "mobilevitv2_100.cvnets_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 99.44429008057794,
+    "used_ema": false,
+    "params_M": 4.391919,
+    "train_sec": 78.42442750930786
+  },
+  {
+    "name": "mobilevitv2_128",
+    "model_id": "mobilevitv2_100.cvnets_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.391919,
+    "train_sec": 60.67609405517578
+  },
+  {
+    "name": "mobilevitv2_128",
+    "model_id": "mobilevitv2_100.cvnets_in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.391919,
+    "train_sec": 60.231844425201416
+  },
+  {
+    "name": "edgenext_s_128",
+    "model_id": "edgenext_small.usi_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 5.283662,
+    "train_sec": 74.26321601867676
+  },
+  {
+    "name": "edgenext_s_128",
+    "model_id": "edgenext_small.usi_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 5.283662,
+    "train_sec": 62.168874740600586
+  },
+  {
+    "name": "edgenext_s_128",
+    "model_id": "edgenext_small.usi_in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 99.44429008057794,
+    "used_ema": false,
+    "params_M": 5.283662,
+    "train_sec": 61.83693242073059
+  },
+  {
+    "name": "resnet50_128",
+    "model_id": "resnet50.a1_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 23.520326,
+    "train_sec": 78.74630236625671
+  },
+  {
+    "name": "resnet50_128",
+    "model_id": "resnet50.a1_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 23.520326,
+    "train_sec": 66.46140432357788
+  },
+  {
+    "name": "resnet50_128",
+    "model_id": "resnet50.a1_in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 23.520326,
+    "train_sec": 66.51640152931213
+  },
+  {
+    "name": "mnv3_large_128",
+    "model_id": "mobilenetv3_large_100.ra_in1k",
+    "input_size": 128,
+    "lr": 0.0001,
+    "val_f1": 93.15928797684481,
+    "used_ema": false,
+    "params_M": 4.209718,
+    "train_sec": 69.314932346344
+  },
+  {
+    "name": "mnv3_large_128",
+    "model_id": "mobilenetv3_large_100.ra_in1k",
+    "input_size": 128,
+    "lr": 0.0003,
+    "val_f1": 98.32328371333459,
+    "used_ema": false,
+    "params_M": 4.209718,
+    "train_sec": 52.49504899978638
+  },
+  {
+    "name": "mnv3_large_128",
+    "model_id": "mobilenetv3_large_100.ra_in1k",
+    "input_size": 128,
+    "lr": 0.001,
+    "val_f1": 100.0,
+    "used_ema": false,
+    "params_M": 4.209718,
+    "train_sec": 51.788471937179565
+  }
+]

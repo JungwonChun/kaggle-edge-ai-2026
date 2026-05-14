@@ -1,0 +1,29 @@
+{
+  "student_model": "fastvit_t12.apple_in1k",
+  "student_input": 128,
+  "epochs_per_fold": 30,
+  "n_folds": 5,
+  "notta_per_fold": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "tta_per_fold": [
+    99.65274009766686,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "notta_mean": 100.0,
+  "notta_std": 0.0,
+  "tta_mean": 99.93054801953338,
+  "tta_std": 0.13890396093325422,
+  "tta_delta_mean": -0.06945198046662426,
+  "oof_notta_f1": 100.0,
+  "oof_tta_f1": 99.93055525414607,
+  "oof_tta_delta": -0.06944474585392868,
+  "total_time_sec": 278.8238527774811
+}

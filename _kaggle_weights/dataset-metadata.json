@@ -1,0 +1,7 @@
+{
+  "title": "FastViT-T12 NEU-DET fine-tuned (Edge AI Challenge)",
+  "id": "jungwonchun/fastvit-t12-neu-det",
+  "licenses": [{"name": "CC0-1.0"}],
+  "subtitle": "FastViT-T12 fine-tuned for NEU-DET (ONNX fp32, CPU)",
+  "description": "Fine-tuned weights for the 2026-1 Machine Learning In Practice (Edge AI Challenge) Kaggle competition. FastViT-T12 (Apple, 2023, 6.5M params) initialized from `fastvit_t12.apple_in1k` and fine-tuned for 30 epochs on the provided NEU-DET steel surface defect dataset (6 classes). Reparameterized for inference and exported to ONNX (opset 17) for CPU inference via onnxruntime. Use with the matching submit_fastvit_t12.ipynb notebook."
+}

@@ -1,0 +1,18 @@
+{
+  "name": "aug_flip_color",
+  "strategy": "full",
+  "aug": "aug_flip_color",
+  "val_macro_f1": 100.0,
+  "used_ema": false,
+  "perturb_f1": {
+    "clean": 100.0,
+    "blur11": 68.27327346766528,
+    "blur19": 57.38082443155881,
+    "blur23": 52.19201846857673,
+    "noise": 100.0,
+    "jpeg30": 100.0,
+    "stress_avg": 75.56922327356017
+  },
+  "train_time_sec": 75.97127842903137,
+  "trainable_M": 6.534854
+}
